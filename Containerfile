@@ -1,4 +1,4 @@
-FROM docker.io/library/alpine@sha256:00bf191114badd78fb4f7e6bf660e95a73979d7c7dffe2a36b4a089ccbc017c8
+FROM docker.io/library/alpine@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 LABEL org.opencontainers.image.authors="Bengt <bengt@fredhs.net>"
 
 RUN apk update && apk upgrade -a && \
